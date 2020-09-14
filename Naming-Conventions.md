@@ -1,16 +1,16 @@
 # Naming Conventions in CaPTk2
 
-## Module naming
+## Module name
 Placeholder text.
 
-## Plugin naming
+## Plugin name
 Placeholder text.
 
-## File naming
+## File name
 Placeholder text.
 
-## Class naming
+## Class name
 Placeholder text.
 
-## Method naming
+## Method name
 Placeholder text.
