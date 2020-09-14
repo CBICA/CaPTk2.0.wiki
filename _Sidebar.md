@@ -1,6 +1,6 @@
 # [Developer Guide](https://github.com/CBICA/CaPTk2.0/wiki/Developer-Guide)
 * [Build & Package on Windows](https://github.com/CBICA/CaPTk2.0/wiki/Build-&-Package-CaPTk2#windows)
-* Build & Package on macOS
+* Build & Package on macOS (TODO)
 * [Build & Package on Linux](https://github.com/CBICA/CaPTk2.0/wiki/Build-&-Package-CaPTk2#linux-ubuntu)
 ### [Naming Conventions](https://github.com/CBICA/CaPTk2.0/wiki/Naming-Conventions)
 * [Module name](https://github.com/CBICA/CaPTk2.0/wiki/Naming-Conventions#module-name)
