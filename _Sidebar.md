@@ -2,8 +2,9 @@
 * [Build & Package on Windows](https://github.com/CBICA/CaPTk2.0/wiki/Build-from-source-code-(Windows))
 * [Build & Package on macOS](https://github.com/CBICA/CaPTk2.0/wiki/Build-from-source-code-(Mac))
 * [Build & Package on Linux](https://github.com/CBICA/CaPTk2.0/wiki/Build-from-source-code-(Linux))
-### Nomenclature Guidelines
-* File naming
-* Class naming
-* Module naming
-* Plugin naming
+### [Naming Conventions](https://github.com/CBICA/CaPTk2.0/wiki/Naming-Conventions)
+* [Module naming](https://github.com/CBICA/CaPTk2.0/wiki/Naming-Conventions#module-naming)
+* [Plugin naming](https://github.com/CBICA/CaPTk2.0/wiki/Naming-Conventions#plugin-naming)
+* [File naming](https://github.com/CBICA/CaPTk2.0/wiki/Naming-Conventions#file-naming)
+* [Class naming](https://github.com/CBICA/CaPTk2.0/wiki/Naming-Conventions#class-naming)
+* [Method naming](https://github.com/CBICA/CaPTk2.0/wiki/Naming-Conventions#method-naming)
