@@ -4,7 +4,7 @@
 * [Build & Package on Linux](https://github.com/CBICA/CaPTk2.0/wiki/Build-from-source-code-(Linux))\
 ### Guidelines
 * Nomenclature Rules
-** File naming
-** Class naming
-** Module naming
-** Plugin naming
+* * File naming
+* * Class naming
+* * Module naming
+* * Plugin naming
