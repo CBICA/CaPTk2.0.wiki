@@ -104,7 +104,7 @@ This allows the program to run without installing. Just unzip and run bin\MitkWo
 
 This allows the program to be installed like a regular windows program. After that it will be available as MITK Workbench.
 
-## Linux (Ubuntu) build instructions
+## Linux (Ubuntu)
 
 #### Linux (Ubuntu)-specific requirements
 
