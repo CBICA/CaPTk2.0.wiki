@@ -6,9 +6,3 @@
 5. Set CMAKE_BUILD_TYPE to "Release" (or "Debug" if you want to develop with a debugger, but remember to **only distribute "Release" to end users**)
 6. Configure and Generate the MITK Superbuild
 
-* **Modules**
-1. All files in Modules will be in namespace "captk".
-2. Each class will have a separate file.
-3. File Naming convention: Each file will start with namespace followed by class name. For ex: a class named "Example" will have the .h/.cpp files named as "captkExample.h" and "captkExample.cpp" respectively.
-
-* **Plugins**
