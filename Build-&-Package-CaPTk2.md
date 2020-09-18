@@ -17,12 +17,12 @@ Note: Use short paths for everything. This is a limitation of Windows. To be sur
 - [Visual Studio 2017](https://visualstudio.microsoft.com/vs/older-downloads/) (Community - aka free - edition is fine). This needs the 2017 c++ toolset. I wasn't able to make it work with the VS2019 generator. I think it is not supported by MITK. After/During install make sure the "Desktop development with C++" workload is installed. The default enabled checkboxes should be fine but make sure that "VC++ 2017 ... tools" and "Visual C++ tools for CMake" are installed.  
 - [NSIS 2.51](https://sourceforge.net/projects/nsis/files/NSIS%202/2.51/). Make sure it's available in path, you can do this by installing nsis-2.51-setup.exe. Don't use version 3+.
 
-#### Clone MITK and the Workshop repository
+#### Clone MITK and the CaPTk2 repository
 
 ```cmd
 cd C:\
 git clone https://github.com/MITK/MITK
-git clone https://github.com/CBICA/MITK-Workshop-Project
+git clone https://github.com/CBICA/CaPTk2.0
 ```
 
 #### Checkout the v2018.04.2 tag of MITK
@@ -45,7 +45,7 @@ Important note: Even though we are on Windows, use '/' as a path separator and n
 - Click configure
 - Set "CMAKE_INSTALL_PREFIX" to "C:/MITK-sb/install"
 - Set "MITK_USE_OpenCV" to true (check the box).
-- Set "MITK_EXTENSION_DIRS" to "C:/MITK-Workshop-Project" (notice the forward slashes)
+- Set "MITK_EXTENSION_DIRS" to "C:/CaPTk2.0" (notice the forward slashes)
 - Configure (and then configure again until there are no more _red_ variables)
 - Click Generate
 - Click "Open Project" - that should open Visual Studio
@@ -112,7 +112,7 @@ Note: This list was compiled in Ubuntu 18.04 and it might be slightly different 
 
 - Run: ```sudo apt install -y build-essential mesa-common-dev libglu1-mesa-dev libtiff5-dev libwrap0-dev libxt-dev libxi-dev g++ git gitk git-gui```
 
-#### Clone MITK and the Workshop repository
+#### Clone MITK and the CaPTk2 repository
 
 You are free to choose whichever paths you want, but for the instruction purposes everything will happen in ```$HOME/Work``` (```$HOME``` aka ```~``` is your home directory, i.e. /home/YOUR_USERNAME)
 
@@ -120,7 +120,7 @@ You are free to choose whichever paths you want, but for the instruction purpose
 mkdir -p ~/Work
 cd ~/Work
 git clone https://github.com/MITK/MITK
-git clone https://github.com/CBICA/MITK-Workshop-Project
+git clone https://github.com/CBICA/CaPTk2.0
 ```
 
 #### Checkout the v2018.04.2 tag of MITK
@@ -143,7 +143,7 @@ These instructions are for a "Release" superbuild. Replace all instances of "Rel
 - Click configure
 - Set "CMAKE_INSTALL_PREFIX" to "/home/YOUR_USERNAME/Work/MITK-sb/Release/install"
 - Set "MITK_USE_OpenCV" to true (check the box).
-- Set "MITK_EXTENSION_DIRS" to "/home/YOUR_USERNAME/Work/MITK-Workshop-Project"
+- Set "MITK_EXTENSION_DIRS" to "/home/YOUR_USERNAME/Work/CaPTk2.0"
 - Set CMAKE_BUILD_TYPE to "Release"
 - Set CMAKE_EXPORT_COMPILE_COMMANDS to true
 - Configure (and then configure again until there are no more _red_ variables)
